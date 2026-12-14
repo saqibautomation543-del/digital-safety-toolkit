@@ -47,7 +47,7 @@
     };
 
     const LINK_PRESETS = [
-        { label: "Safe Domain (example.com)", url: "example.com" },
+        { label: "Safe Domain (example.com)", url: "https://example.com" },
         { label: "Shortened Phishing Style", url: "http://bit.ly/verify-bank-login" },
         { label: "Raw IP Spoof Example", url: "http://192.168.1.10/jazzcash-pin-update" }
     ];
@@ -1242,6 +1242,9 @@
             if (!payload.url || !payload.url.includes(".")) {
                 setValidationError("Enter a valid website URL or domain (e.g., https://example.com or example.com).", document.getElementById("field-url"));
                 return;
+            }
+            if (!/^https?:\/\//i.test(payload.url)) {
+                payload.url = `https://${payload.url}`;
             }
         } else if (moduleName === "financial") {
             if (!payload.institution) {
