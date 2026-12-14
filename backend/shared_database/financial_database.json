@@ -1,0 +1,2029 @@
+{
+  "database_name": "CyberShield AI Pakistan Banks and Wallets Shared Database",
+  "version": "1.0.0",
+  "compiled_on": "2026-12-05",
+  "purpose": "Shared reference data for Module 1 account recovery guidance and Module 3 financial SMS/message investigation.",
+  "scope": {
+    "banks": 33,
+    "wallets": 11,
+    "total_institutions": 44
+  },
+  "verification_policy": {
+    "only_official_institution_websites_or_official_apps_may_confirm_contacts_and_sender_ids": true,
+    "sms_sender_ids_must_not_be_inferred_from_helpline_numbers": true,
+    "sender_id_match_does_not_guarantee_message_authenticity": true,
+    "unknown_or_unconfirmed_values_must_remain_unverified": true,
+    "phone_number_format": "Store domestic number as listed and international +92 format when safely normalizable; short codes remain unchanged."
+  },
+  "common_escalation_resources": [
+    {
+      "name": "SBP Sunwai",
+      "url": "https://sunwai.sbp.org.pk",
+      "phone_as_listed": "021-111-727-273",
+      "phone_international": "+92-21-111-727-273",
+      "verification_status": "listed_in_uploaded_pdf_recheck_current_official_page"
+    },
+    {
+      "name": "Banking Mohtasib Pakistan",
+      "url": "https://www.bankingmohtasib.gov.pk",
+      "phone_as_listed": "021-99217334",
+      "phone_international": "+92-21-99217334",
+      "verification_status": "listed_in_uploaded_pdf_recheck_current_official_page"
+    }
+  ],
+  "institutions": [
+    {
+      "institution_id": "BANK001",
+      "name": "National Bank of Pakistan",
+      "category": "bank",
+      "official_website": "https://www.nbp.com.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-627-627",
+          "international_format": "+9221111627627",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.nbp.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK002",
+      "name": "The Bank of Punjab",
+      "category": "bank",
+      "official_website": "https://www.bop.com.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "111-267-200",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.bop.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK003",
+      "name": "The Bank of Khyber",
+      "category": "bank",
+      "official_website": "https://www.bok.com.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-265-265",
+          "international_format": "+9221111265265",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.bok.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK004",
+      "name": "Sindh Bank",
+      "category": "bank",
+      "official_website": "https://www.sindhbank.com.pk",
+      "official_email": null,
+      "complaint_email": "complaints@sindhbank.com.pk",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "0800-33322",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "021-111-333-225",
+          "international_format": "+9221111333225",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.sindhbank.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK005",
+      "name": "First Women Bank",
+      "category": "bank",
+      "official_website": "https://www.fwbl.com.pk",
+      "official_email": null,
+      "complaint_email": "complaint.management@fwbl.com.pk",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-11-3925",
+          "international_format": "+9221111113925",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "0331-3925-111",
+          "international_format": "+923313925111",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.fwbl.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK006",
+      "name": "Allied Bank",
+      "category": "bank",
+      "official_website": "https://www.abl.com",
+      "official_email": null,
+      "complaint_email": "complaint.management@abl.com",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "111-225-225",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.abl.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK007",
+      "name": "Askari Bank",
+      "category": "bank",
+      "official_website": "https://askaribank.com",
+      "official_email": null,
+      "complaint_email": "customerservices@askaribank.com.pk",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "111-000-787",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://askaribank.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK008",
+      "name": "Bank Alfalah",
+      "category": "bank",
+      "official_website": "https://www.bankalfalah.com",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-225-111",
+          "international_format": "+9221111225111",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.bankalfalah.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK009",
+      "name": "Bank AL Habib",
+      "category": "bank",
+      "official_website": "https://www.bankalhabib.com",
+      "official_email": null,
+      "complaint_email": "info@bankalhabib.com",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "111-014-014",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        },
+        {
+          "number_as_listed_in_pdf": "021-32446978",
+          "international_format": "+922132446978",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.bankalhabib.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "pdf_marked_official_site",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK010",
+      "name": "BankIslami Pakistan",
+      "category": "bank",
+      "official_website": "https://bankislami.com.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "111-475-264",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://bankislami.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK011",
+      "name": "Faysal Bank",
+      "category": "bank",
+      "official_website": "https://www.faysalbank.com",
+      "official_email": null,
+      "complaint_email": "customercomplaint@faysalbank.com",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-06-06-06",
+          "international_format": "+9221111060606",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.faysalbank.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK012",
+      "name": "Habib Bank Limited (HBL)",
+      "category": "bank",
+      "official_website": "https://www.hbl.com",
+      "official_email": null,
+      "complaint_email": "customer.complaints@hbl.com",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "111-111-425",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        },
+        {
+          "number_as_listed_in_pdf": "111-555-425",
+          "international_format": null,
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "111-425-111",
+          "international_format": null,
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "111-777-425",
+          "international_format": null,
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "111-666-425",
+          "international_format": null,
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "111-444-425",
+          "international_format": null,
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.hbl.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "pdf_marked_official_site",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK013",
+      "name": "Habib Metropolitan Bank",
+      "category": "bank",
+      "official_website": "https://www.hmb.com.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-142-242",
+          "international_format": "+9221111142242",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.hmb.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK014",
+      "name": "JS Bank",
+      "category": "bank",
+      "official_website": "https://www.jsbl.com",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-654-321",
+          "international_format": "+9221111654321",
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        },
+        {
+          "number_as_listed_in_pdf": "051-111-654-321",
+          "international_format": "+9251111654321",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "021-111-444-000",
+          "international_format": "+9221111444000",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "0800-01122",
+          "international_format": null,
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "021-32799009",
+          "international_format": "+922132799009",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.jsbl.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "pdf_marked_official_site",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK015",
+      "name": "MCB Bank",
+      "category": "bank",
+      "official_website": "https://www.mcb.com.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-000-622",
+          "international_format": "+9221111000622",
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        },
+        {
+          "number_as_listed_in_pdf": "042-111-000-622",
+          "international_format": "+9242111000622",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.mcb.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "pdf_marked_official_site",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK016",
+      "name": "Meezan Bank",
+      "category": "bank",
+      "official_website": "https://www.meezanbank.com",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-331-331",
+          "international_format": "+9221111331331",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "021-111-331-332",
+          "international_format": "+9221111331332",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.meezanbank.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK017",
+      "name": "Soneri Bank",
+      "category": "bank",
+      "official_website": "https://www.soneribank.com",
+      "official_email": null,
+      "complaint_email": "complaint.suggestion@soneribank.com",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-567-890",
+          "international_format": "+9221111567890",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.soneribank.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK018",
+      "name": "Standard Chartered Bank Pakistan",
+      "category": "bank",
+      "official_website": "https://www.sc.com/pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "111-002-002",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.sc.com/pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK019",
+      "name": "United Bank Limited (UBL)",
+      "category": "bank",
+      "official_website": "https://www.ubldigital.com",
+      "official_email": null,
+      "complaint_email": "customer.services@ubl.com.pk",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-825-888",
+          "international_format": "+9221111825888",
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        },
+        {
+          "number_as_listed_in_pdf": "021-111-825-777",
+          "international_format": "+9221111825777",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "021-111-825-666",
+          "international_format": "+9221111825666",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "021-32446949",
+          "international_format": "+922132446949",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.ubldigital.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "pdf_marked_official_site",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK020",
+      "name": "Dubai Islamic Bank Pakistan",
+      "category": "bank",
+      "official_website": "https://www.dibpak.com",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "111-786-342",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.dibpak.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK021",
+      "name": "Al Baraka Bank Pakistan",
+      "category": "bank",
+      "official_website": "https://www.albaraka.com.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-113-442",
+          "international_format": "+9221111113442",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.albaraka.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK022",
+      "name": "MCB Islamic Bank",
+      "category": "bank",
+      "official_website": "https://www.mcbislamicbank.com",
+      "official_email": null,
+      "complaint_email": "service.quality@mcbislamicbank.com",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "042-111-222-642",
+          "international_format": "+9242111222642",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.mcbislamicbank.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK023",
+      "name": "Bank of China Pakistan",
+      "category": "bank",
+      "official_website": "https://www.bankofchina.com/pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-33110688 ext 668",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "0345-3440022",
+          "international_format": "+923453440022",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.bankofchina.com/pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK024",
+      "name": "Citibank Pakistan",
+      "category": "bank",
+      "official_website": "https://www.citibank.com/icg/sa/emea/pakistan",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-999-999",
+          "international_format": "+9221111999999",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.citibank.com/icg/sa/emea/pakistan",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK025",
+      "name": "Deutsche Bank AG Pakistan",
+      "category": "bank",
+      "official_website": "https://country.db.com/pakistan",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "042-36308141",
+          "international_format": "+924236308141",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://country.db.com/pakistan",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK026",
+      "name": "Industrial and Commercial Bank of China (ICBC) Pakistan",
+      "category": "bank",
+      "official_website": "https://www.icbc.com.cn",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-195-588",
+          "international_format": "+9221111195588",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "021-35208988",
+          "international_format": "+922135208988",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.icbc.com.cn",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK027",
+      "name": "Easypaisa Digital Bank",
+      "category": "bank",
+      "official_website": "https://easypaisa.com.pk",
+      "official_email": null,
+      "complaint_email": "complaints@easypaisa.com.pk",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "042-111-003-737",
+          "international_format": "+9242111003737",
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        },
+        {
+          "number_as_listed_in_pdf": "3737",
+          "international_format": null,
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "345-545",
+          "international_format": null,
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://easypaisa.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "pdf_marked_official_site",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK028",
+      "name": "Mashreq Bank Pakistan",
+      "category": "bank",
+      "official_website": "https://www.mashreq.com/en/pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-000-636",
+          "international_format": "+9221111000636",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.mashreq.com/en/pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK029",
+      "name": "Raqami Islamic Digital Bank",
+      "category": "bank",
+      "official_website": null,
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "051-111-727-264",
+          "international_format": "+9251111727264",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK030",
+      "name": "Zarai Taraqiati Bank Limited (ZTBL)",
+      "category": "bank",
+      "official_website": "https://ztbl.com.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "0800-14001",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "111-30-30-30",
+          "international_format": null,
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://ztbl.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK031",
+      "name": "The Punjab Provincial Cooperative Bank",
+      "category": "bank",
+      "official_website": "https://ppcbl.punjab.gov.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "042-111-772-250",
+          "international_format": "+9242111772250",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://ppcbl.punjab.gov.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK032",
+      "name": "Bank Makramah",
+      "category": "bank",
+      "official_website": null,
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "111-24365",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "needs_verification",
+      "last_verified": null
+    },
+    {
+      "institution_id": "BANK033",
+      "name": "Samba Bank Pakistan",
+      "category": "bank",
+      "official_website": "https://www.samba.com.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-172-622",
+          "international_format": "+9221111172622",
+          "purpose": "main_helpline",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.samba.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "sbp_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "WALLET001",
+      "name": "Easypaisa",
+      "category": "wallet",
+      "official_website": "https://easypaisa.com.pk",
+      "official_email": null,
+      "complaint_email": "complaints@easypaisa.com.pk",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "042-111-003-737",
+          "international_format": "+9242111003737",
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        },
+        {
+          "number_as_listed_in_pdf": "3737",
+          "international_format": null,
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "345-545",
+          "international_format": null,
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://easypaisa.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "pdf_marked_official_site",
+      "last_verified": null
+    },
+    {
+      "institution_id": "WALLET002",
+      "name": "JazzCash",
+      "category": "wallet",
+      "official_website": "https://www.jazzcash.com.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "051-111-124-444",
+          "international_format": "+9251111124444",
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        },
+        {
+          "number_as_listed_in_pdf": "4444",
+          "international_format": null,
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "051-111-962-962",
+          "international_format": "+9251111962962",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.jazzcash.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "pdf_marked_official_site",
+      "last_verified": null
+    },
+    {
+      "institution_id": "WALLET003",
+      "name": "NayaPay",
+      "category": "wallet",
+      "official_website": "https://www.nayapay.com",
+      "official_email": null,
+      "complaint_email": "support@nayapay.com",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-222-729",
+          "international_format": "+9221111222729",
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.nayapay.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "pdf_marked_official_site",
+      "last_verified": null
+    },
+    {
+      "institution_id": "WALLET004",
+      "name": "SadaPay",
+      "category": "wallet",
+      "official_website": "https://sadapay.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "0800-1-7232",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://sadapay.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "pdf_marked_official_site",
+      "last_verified": null
+    },
+    {
+      "institution_id": "WALLET005",
+      "name": "OPay",
+      "category": "wallet",
+      "official_website": "https://www.opay.com.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.opay.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "not_found_in_pdf",
+      "last_verified": null
+    },
+    {
+      "institution_id": "WALLET006",
+      "name": "Digitt+",
+      "category": "wallet",
+      "official_website": "https://digitt.com.pk",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://digitt.com.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "not_found_in_pdf",
+      "last_verified": null
+    },
+    {
+      "institution_id": "WALLET007",
+      "name": "OneZapp",
+      "category": "wallet",
+      "official_website": "https://onezapp.com",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://onezapp.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "not_found_in_pdf",
+      "last_verified": null
+    },
+    {
+      "institution_id": "WALLET008",
+      "name": "Keenu",
+      "category": "wallet",
+      "official_website": "https://keenu.pk",
+      "official_email": null,
+      "complaint_email": "help@keenu.pk",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-153368",
+          "international_format": "+9221111153368",
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://keenu.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "app_listing_recheck",
+      "last_verified": null
+    },
+    {
+      "institution_id": "WALLET009",
+      "name": "HBL Konnect",
+      "category": "wallet",
+      "official_website": "https://www.hbl.com",
+      "official_email": null,
+      "complaint_email": null,
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "111-425-111",
+          "international_format": null,
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.hbl.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "pdf_marked_official_site",
+      "last_verified": null
+    },
+    {
+      "institution_id": "WALLET010",
+      "name": "UPaisa",
+      "category": "wallet",
+      "official_website": "https://www.upaisa.com",
+      "official_email": null,
+      "complaint_email": "complaints@ubank.com.pk",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "042-111-786-365",
+          "international_format": "+9242111786365",
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        },
+        {
+          "number_as_listed_in_pdf": "7777",
+          "international_format": null,
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        },
+        {
+          "number_as_listed_in_pdf": "051-111-282-265",
+          "international_format": "+9251111282265",
+          "purpose": "additional_number_purpose_to_confirm",
+          "verification_status": "requires_official_recheck"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://www.upaisa.com",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "pdf_marked_official_site",
+      "last_verified": null
+    },
+    {
+      "institution_id": "WALLET011",
+      "name": "Zindigi",
+      "category": "wallet",
+      "official_website": "https://zindigi.pk",
+      "official_email": null,
+      "complaint_email": "support@zindigi.pk",
+      "phone_numbers": [
+        {
+          "number_as_listed_in_pdf": "021-111-556-677",
+          "international_format": "+9221111556677",
+          "purpose": "main_helpline",
+          "verification_status": "pdf_reports_official_site_check"
+        }
+      ],
+      "sms_sender_ids": [],
+      "sms_sender_numbers": [],
+      "recovery_information": {
+        "guidance": [
+          "Use only the institution's official website or official app to start account recovery.",
+          "Contact the institution through a verified official helpline and request protection of the affected account or digital access.",
+          "Never share OTP, PIN, password, card security code, or full credentials with anyone contacting you.",
+          "Keep transaction references, message screenshots, dates, and complaint reference numbers for the institution."
+        ],
+        "verification_status": "generic_safety_guidance_not_institution_specific"
+      },
+      "complaint_procedure": {
+        "steps": [
+          "Submit the complaint through the institution's official complaint channel or app.",
+          "Ask for a complaint/reference number and retain it.",
+          "If unresolved, follow the applicable regulator or ombudsman escalation route for that institution type."
+        ],
+        "verification_status": "general_process_requires_institution_specific_confirmation"
+      },
+      "source_urls": [
+        "https://zindigi.pk",
+        "https://www.sbp.org.pk/assets/document/publications/SSB_June_2026_Appendices.pdf"
+      ],
+      "source_notes": "Contact values transcribed from the user's uploaded PDF. The PDF itself marks some entries as official-site checked and others as SBP/app-listing re-check; this file preserves that distinction and does not independently certify every value.",
+      "pdf_contact_status": "pdf_marked_official_site",
+      "last_verified": null
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "version": "1.1",
+  "country": "Pakistan",
+  "resources": [
+    {
+      "id": "police_emergency",
+      "name": "Punjab Police Emergency",
+      "description": "Police assistance for immediate danger and urgent safety situations.",
+      "phone": "15",
+      "website": "https://punjabpolice.gov.pk/emergency_help",
+      "applies_to": [
+        "immediate_danger"
+      ],
+      "region": "Punjab"
+    },
+    {
+      "id": "rescue_1122",
+      "name": "Rescue 1122",
+      "description": "Emergency ambulance, rescue and disaster response service.",
+      "phone": "1122",
+      "website": "https://www.rescue.gov.pk/",
+      "applies_to": [
+        "immediate_danger"
+      ],
+      "region": "Punjab"
+    },
+    {
+      "id": "virtual_women_police",
+      "name": "Virtual Women Police Station",
+      "description": "Confidential police assistance for women facing harassment, threats and other safety concerns. Call 15 and press 2.",
+      "phone": "15 (Press 2)",
+      "website": "https://vwps.psca.gop.pk/",
+      "applies_to": [
+        "harassment_women_safety"
+      ],
+      "region": "Punjab"
+    },
+    {
+      "id": "nccia",
+      "name": "National Cyber Crime Investigation Agency",
+      "description": "Official channel for reporting cybercrime, online harassment, blackmail and digital fraud.",
+      "phone": "1799",
+      "website": "https://complaint.nccia.gov.pk/",
+      "applies_to": [
+        "cybercrime",
+        "financial_fraud",
+        "harassment_women_safety"
+      ],
+      "region": "Pakistan"
+    },
+    {
+      "id": "punjab_police_complaints",
+      "name": "Punjab Police IGP Complaint Center",
+      "description": "Register complaints about police services and related grievances.",
+      "phone": "1787",
+      "website": "https://www.punjabpolice.gov.pk/cms",
+      "applies_to": [
+        "police_complaint"
+      ],
+      "region": "Punjab"
+    },
+    {
+      "id": "nadra",
+      "name": "NADRA Customer Support",
+      "description": "Official assistance for CNIC identity services, lost card guidance and application information.",
+      "phone": "1777",
+      "website": "https://www.nadra.gov.pk/identityDocument/cnic?action=reprint",
+      "applies_to": [
+        "lost_documents",
+        "government_services"
+      ],
+      "region": "Pakistan"
+    },
+    {
+      "id": "pakistan_citizen_portal",
+      "name": "Pakistan Citizen Portal",
+      "description": "Government platform for submitting complaints and grievances related to government organizations.",
+      "phone": "",
+      "website": "https://citizenportal.gov.pk/",
+      "applies_to": [
+        "government_services",
+        "police_complaint"
+      ],
+      "region": "Pakistan"
+    }
+  ]
+}

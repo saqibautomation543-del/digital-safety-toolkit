@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f9ff">
+    <title>Safety Assistance | Digital Safety Toolkit</title>
+    <link rel="icon" type="image/jpeg" href="../assets/ds-logo.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
+    <link rel="stylesheet" href="../assets/module.css">
+</head>
+<body data-module="safety">
+<canvas id="bg-3d-canvas" aria-hidden="true"></canvas>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a href="../index.html" class="brand">
+            <span class="brand-logo-wrap">
+                <img class="brand-logo-img" src="../assets/ds-logo.jpg" alt="DS Digital Safety Toolkit logo">
+            </span>
+            <span class="brand-text">
+                <strong>Digital Safety Toolkit</strong>
+                <small>Your Safety Companion</small>
+            </span>
+        </a>
+        <nav class="crystal-nav" aria-label="Primary navigation">
+            <a class="nav-tab" href="../index.html">Home</a>
+            <a class="nav-tab" href="recovery.html">Recovery</a>
+            <a class="nav-tab" href="link.html">Link Check</a>
+            <a class="nav-tab" href="financial.html">Financial SMS</a>
+            <a class="nav-tab" href="safety.html" aria-current="page">Safety Help</a>
+        </nav>
+        <div class="header-actions">
+            <button id="tour-trigger" class="btn-ghost" type="button">Replay Guide</button>
+            <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+        </div>
+    </div>
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+        <a class="nav-tab" href="../index.html">Home</a>
+        <a class="nav-tab" href="recovery.html">Recovery Assistant</a>
+        <a class="nav-tab" href="link.html">Link &amp; Website Check</a>
+        <a class="nav-tab" href="financial.html">Financial Scam Check</a>
+        <a class="nav-tab" href="safety.html" aria-current="page">Safety Assistance</a>
+    </nav>
+</header>
+
+<main id="main-content" class="module-shell">
+    <section class="urgent-strip" aria-labelledby="urgent-help-heading">
+        <h2 id="urgent-help-heading">Immediate Emergency &amp; Official Contacts (Pakistan)</h2>
+        <div class="urgent-grid">
+            <div class="urgent-chip"><strong>Police Emergency: 15</strong>Physical threat or urgent danger</div>
+            <div class="urgent-chip"><strong>Rescue: 1122</strong>Medical, fire &amp; rescue emergency</div>
+            <div class="urgent-chip"><strong>Virtual Women Police: 15 (Press 2)</strong>Confidential harassment &amp; women safety</div>
+            <div class="urgent-chip"><strong>NCCIA Cybercrime: 1799</strong>Online fraud, hacking &amp; blackmail</div>
+            <div class="urgent-chip"><strong>NADRA Support: 1777</strong>Lost CNIC &amp; identity verification</div>
+        </div>
+    </section>
+
+    <section id="tour-panel" class="tour-panel" aria-live="polite" hidden></section>
+    <div id="module-root">
+        <div class="result-card state-loading">Loading Safety Assistance...</div>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div><strong>Digital Safety Toolkit</strong> · Your Safety Companion · © <span id="current-year"></span> Saqib</div>
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="../index.html">Home</a>
+            <a href="recovery.html">Recovery</a>
+            <a href="link.html">Link Check</a>
+            <a href="financial.html">Financial SMS</a>
+            <a href="safety.html">Safety Help</a>
+        </nav>
+        <div>Guidance only; call 15 or 1122 immediately in physical emergencies.</div>
+    </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="../assets/theme.js"></script>
+<script src="../assets/fx3d.js"></script>
+<script src="../assets/app.js"></script>
+<script src="../assets/tour.js"></script>
+<script src="../assets/module.js"></script>
+</body>
+</html>

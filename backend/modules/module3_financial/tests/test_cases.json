@@ -1,0 +1,45 @@
+{
+  "module": "Financial SMS Verification & Scam Analyzer",
+  "test_cases": [
+    {
+      "id": 1,
+      "name": "Normal Bank SMS",
+      "institution": "HBL",
+      "sender": "HBL",
+      "message": "Your account transaction notification is available.",
+      "expected_risk": "LOW"
+    },
+    {
+      "id": 2,
+      "name": "OTP Sharing Request",
+      "institution": "HBL",
+      "sender": "Unknown",
+      "message": "Share OTP immediately to avoid account suspension.",
+      "expected_risk": "CRITICAL"
+    },
+    {
+      "id": 3,
+      "name": "Urgent Account Warning",
+      "institution": "UBL",
+      "sender": "Unknown",
+      "message": "Urgent! Your account is blocked. Verify now.",
+      "expected_risk": "MEDIUM"
+    },
+    {
+      "id": 4,
+      "name": "Suspicious Payment Request",
+      "institution": "Easypaisa",
+      "sender": "Unknown",
+      "message": "Send money immediately for account verification fee.",
+      "expected_risk": "HIGH"
+    },
+    {
+      "id": 5,
+      "name": "Message Containing a Link",
+      "institution": "JazzCash",
+      "sender": "Unknown",
+      "message": "Please visit https://example.com to check your account.",
+      "expected_risk": "MEDIUM"
+    }
+  ]
+}

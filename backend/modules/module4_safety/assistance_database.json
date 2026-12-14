@@ -1,0 +1,125 @@
+{
+  "version": "1.0",
+  "module": "Smart Life & Safety Assistance",
+  "guidance": {
+    "immediate_danger": {
+      "title": "Immediate Safety Assistance",
+      "summary": "Agar kisi ko foran physical danger hai to emergency services se rabta karein.",
+      "steps": [
+        "Agar safe ho to kisi public ya secure jagah par chale jayein.",
+        "Punjab Police emergency 15 par call karein.",
+        "Medical ya rescue emergency ke liye Rescue 1122 se rabta karein.",
+        "Kisi trusted family member ya adult ko inform karein.",
+        "Threat dene wale shakhs ka akelay samna na karein."
+      ],
+      "learning_tips": [
+        "Emergency contacts apne phone mein save rakhein.",
+        "Apni safety ko sab se pehle priority dein."
+      ]
+    },
+    "harassment_women_safety": {
+      "title": "Harassment & Women Safety",
+      "summary": "Harassment, stalking, threats aur blackmail ke cases mein safe reporting channels use karein.",
+      "steps": [
+        "Immediate physical danger mein Police 15 par call karein.",
+        "Relevant messages aur evidence safe rakhein.",
+        "Unknown person ko personal information share na karein.",
+        "Punjab Virtual Women Police Station ke liye 15 dial karke option 2 use karein.",
+        "Online harassment ke liye NCCIA helpline 1799 ya official complaint portal use karein."
+      ],
+      "learning_tips": [
+        "Social media privacy settings regularly check karein.",
+        "Passwords aur OTP kisi ke saath share na karein."
+      ]
+    },
+    "financial_fraud": {
+  "title": "Financial Fraud Assistance",
+  "summary": "Bank ya wallet fraud ki surat mein foran apne financial provider ko inform karein aur unauthorized transactions report karein.",
+  "steps": [
+    "Apne bank ya wallet ki official helpline ya app ke support channel se foran rabta karein.",
+    "Unauthorized transaction report karein aur zaroorat par account, card ya wallet temporarily block ya secure karwane ki request karein.",
+    "Transaction ID, amount, date, time aur payment receipt ka record save karein.",
+    "OTP, PIN, password ya recovery code kisi ke saath share na karein.",
+    "Cyber-enabled financial fraud NCCIA helpline 1799 ya official complaint portal par report karein."
+  ],
+  "learning_tips": [
+    "Bank ya wallet ki helpline hamesha official website ya app se verify karein.",
+    "Unknown links par banking information enter na karein."
+  ]
+},
+    "cybercrime": {
+      "title": "Cybercrime & Account Security",
+      "summary": "Hacked accounts, fake profiles aur online abuse ke cases mein account secure aur evidence preserve karein.",
+      "steps": [
+        "Affected account ka official recovery process use karein.",
+        "Password change karein aur two-step verification enable karein.",
+        "Unknown active sessions logout karein.",
+        "Relevant screenshots aur account details preserve karein.",
+        "NCCIA helpline 1799 ya official complaint portal par report karein."
+      ],
+      "learning_tips": [
+        "Har account ke liye unique password use karein.",
+        "OTP aur recovery codes kisi ke saath share na karein."
+      ]
+    },
+    "lost_documents": {
+      "title": "Lost Documents Assistance",
+      "summary": "Lost CNIC, passport ya identity documents ke liye relevant issuing authority ka official process follow karein.",
+      "steps": [
+        "Agar document chori hua hai ya misuse ka concern hai to relevant police channel se guidance lein.",
+        "Lost CNIC ke liye NADRA ka official reprint process check karein.",
+        "PakID app ya NADRA helpline 1777 se current requirements confirm karein.",
+        "Passport ke liye Directorate General of Immigration and Passports ki official website check karein.",
+        "Unknown agents ko personal documents ya identity details na bhejein."
+      ],
+      "learning_tips": [
+        "Important documents ka secure backup rakhein.",
+        "Replacement ke liye sirf official government channels use karein."
+      ]
+    },
+    "police_complaint": {
+      "title": "Police Complaint Assistance",
+      "summary": "Police complaint ke liye emergency aur general complaint channels alag ho sakte hain.",
+      "steps": [
+        "Immediate emergency mein Punjab Police 15 use karein.",
+        "General complaint ke liye Punjab Police official complaint system check karein.",
+        "Punjab Police IGP Complaint Center ka number 1787 hai.",
+        "Incident ki date, time aur relevant evidence organize karein.",
+        "Complaint submit karne ke baad acknowledgement ya tracking reference save karein."
+      ],
+      "learning_tips": [
+        "Complaint mein factual information dein.",
+        "Apni complaint ki copy aur reference number safe rakhein."
+      ]
+    },
+    "government_services": {
+      "title": "Government Services Assistance",
+      "summary": "Government departments aur public services ke official portals find karne mein guidance.",
+      "steps": [
+        "Pehle relevant government department identify karein.",
+        "Us department ki official website ya Pakistan Citizen Portal check karein.",
+        "Eligibility aur required documents verify karein.",
+        "Official fee aur application process check karein.",
+        "Application reference number save karein."
+      ],
+      "learning_tips": [
+        "Government website ka official domain verify karein.",
+        "Unknown agents ko payment ya personal information na dein."
+      ]
+    },
+    "general_safety": {
+      "title": "General Safety Guidance",
+      "summary": "Aapki problem kisi specific supported category mein identify nahi hui.",
+      "steps": [
+        "Apni problem ko thori detail ke saath describe karein.",
+        "Passwords, OTP aur PIN share na karein.",
+        "Immediate danger mein local emergency services se rabta karein.",
+        "Sirf official websites aur contact channels use karein."
+      ],
+      "learning_tips": [
+        "Unknown messages aur urgent payment requests verify karein.",
+        "Personal information online share karte waqt ehtiyat karein."
+      ]
+    }
+  }
+}

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f9ff">
+    <title>Digital Safety Toolkit | Your Safety Companion</title>
+    <link rel="icon" type="image/jpeg" href="assets/ds-logo.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="home">
+<canvas id="bg-3d-canvas" aria-hidden="true"></canvas>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header class="site-header">
+    <div class="header-inner">
+        <a href="index.html" class="brand">
+            <span class="brand-logo-wrap">
+                <img class="brand-logo-img" src="assets/ds-logo.jpg" alt="DS Digital Safety Toolkit logo">
+            </span>
+            <span class="brand-text">
+                <strong>Digital Safety Toolkit</strong>
+                <small>Your Safety Companion</small>
+            </span>
+        </a>
+
+        <nav class="crystal-nav" aria-label="Primary navigation">
+            <a class="nav-tab" href="index.html" aria-current="page">Home</a>
+            <a class="nav-tab" href="pages/recovery.html">Recovery</a>
+            <a class="nav-tab" href="pages/link.html">Link Check</a>
+            <a class="nav-tab" href="pages/financial.html">Financial SMS</a>
+            <a class="nav-tab" href="pages/safety.html">Safety Help</a>
+        </nav>
+
+        <div class="header-actions">
+            <button id="tour-trigger" class="btn-ghost" type="button">Help / Tour</button>
+            <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+        </div>
+    </div>
+
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+        <a class="nav-tab" href="index.html" aria-current="page">Home</a>
+        <a class="nav-tab" href="pages/recovery.html">Recovery Assistant</a>
+        <a class="nav-tab" href="pages/link.html">Link &amp; Website Check</a>
+        <a class="nav-tab" href="pages/financial.html">Financial Scam Check</a>
+        <a class="nav-tab" href="pages/safety.html">Safety Assistance</a>
+    </nav>
+</header>
+
+<main id="main-content" class="page-shell">
+    <section id="tour-panel" class="tour-panel" aria-live="polite" hidden></section>
+
+    <section class="hero-grid" aria-labelledby="hero-heading">
+        <div>
+            <span class="eyebrow">3D Digital Protection Hub · Pakistan</span>
+            <h1 id="hero-heading" class="hero-title">Your Safety.<br><span>Your Control.</span></h1>
+            <p class="hero-subtitle">
+                Practical cybersecurity companion for account recovery, suspicious link analysis,
+                Pakistani banking &amp; wallet SMS screening, and emergency safety guidance.
+            </p>
+            <div class="hero-cta-row">
+                <a class="btn-primary" href="#chatbot-hub">Ask Roman Urdu Assistant →</a>
+                <a class="btn-ghost" href="#tools">Explore 4 Modules</a>
+                <button id="hero-tour-btn" class="btn-ghost" type="button">Guided Tour</button>
+            </div>
+        </div>
+
+        <div class="shield-stage">
+            <div class="crystal-orbit">
+                <div class="shield-ring" aria-hidden="true"></div>
+                <div class="shield-ring-inner" aria-hidden="true"></div>
+                <div class="ds-hero-medallion">
+                    <img class="ds-hero-logo" src="assets/ds-logo.jpg" alt="Digital Safety Toolkit 3D Logo">
+                </div>
+            </div>
+            <div class="shield-telemetry">
+                <span class="telemetry-chip">3D CRYSTAL CORE</span>
+                <span class="telemetry-chip">4 SAFETY MODULES</span>
+            </div>
+            <div class="shield-caption">Your Safety Companion</div>
+        </div>
+    </section>
+
+    <section class="crystal-panel status-bar" aria-labelledby="status-heading" aria-live="polite">
+        <h2 id="status-heading" class="sr-only">System Connectivity Status</h2>
+        <div class="status-summary">
+            <span id="gateway-dot" class="status-dot" aria-hidden="true"></span>
+            <span id="gateway-status-text">Checking gateway and module status...</span>
+        </div>
+        <div id="module-status-pills" class="status-pills">
+            <span class="status-pill">Recovery: Unknown</span>
+            <span class="status-pill">Link Check: Unknown</span>
+            <span class="status-pill">Financial: Unknown</span>
+            <span class="status-pill">Safety: Unknown</span>
+        </div>
+        <button id="health-retry-btn" class="btn-ghost" type="button">Refresh Status</button>
+    </section>
+
+    <section id="chatbot-hub" class="section-block crystal-panel chatbot-card" aria-labelledby="chatbot-heading">
+        <div class="chatbot-topbar">
+            <div class="chatbot-identity">
+                <span class="bot-avatar" aria-hidden="true">AI</span>
+                <div>
+                    <h2 id="chatbot-heading" style="margin:0; font-size:18px;">CyberShield Helper Chatbot (Roman Urdu &amp; English)</h2>
+                    <p style="margin:0; font-size:13px; color:var(--text-muted);">Predefined Roman Urdu sawal par click karein ya apna masla likhein</p>
+                </div>
+            </div>
+            <span class="telemetry-chip">INSTANT GUIDANCE</span>
+        </div>
+
+        <div class="chat-chips" role="group" aria-label="Predefined Roman Urdu Questions">
+            <button type="button" class="chat-chip-btn" data-chat-preset="hack">Mera Facebook ya WhatsApp hack ho gaya hai, kya karun?</button>
+            <button type="button" class="chat-chip-btn" data-chat-preset="sms">JazzCash / Easypaisa ka fake SMS aaya hai, kaise check karun?</button>
+            <button type="button" class="chat-chip-btn" data-chat-preset="link">Kisi ne ajeeb link bheja hai, kya yeh safe hai?</button>
+            <button type="button" class="chat-chip-btn" data-chat-preset="harassment">Mujhe online blackmail ya harassment ho rahi hai</button>
+            <button type="button" class="chat-chip-btn" data-chat-preset="cnic">Mera CNIC ya passport gum ho gaya hai</button>
+            <button type="button" class="chat-chip-btn" data-chat-preset="otp">Call par bank wale OTP maang rahe hain, kya bataun?</button>
+        </div>
+
+        <div id="chat-thread" class="chat-thread" aria-live="polite">
+            <div class="chat-bubble bot">
+                <strong>CyberShield Helper:</strong>
+                <span>Assalam-o-Alaikum! Main aapka Digital Safety Companion hoon. Upar diye gaye Roman Urdu sawalon mein se koi choose karein ya neeche apna masla likhein — main foran aapko sahi tool aur safe steps bataunga.</span>
+            </div>
+        </div>
+
+        <div class="router-box">
+            <label for="assistant-input" class="sr-only">Describe your safety concern in Roman Urdu or English</label>
+            <input id="assistant-input" type="text" placeholder="Apna sawal likhein (e.g. Mera Gmail hack ho gaya hai ya link check karna hai)...">
+            <button id="assistant-send" class="btn-primary" type="button">Send →</button>
+        </div>
+        <div id="assistant-response" class="router-feedback" aria-live="polite"></div>
+    </section>
+
+    <section id="tools" class="section-block" aria-labelledby="tools-heading">
+        <div class="section-head">
+            <span class="eyebrow">Protection Center</span>
+            <h2 id="tools-heading">Four Core Safety Modules</h2>
+            <p>Each module features interactive submodules, checklists, and live Gateway integration.</p>
+        </div>
+
+        <div class="tools-grid">
+            <a class="tool-card" data-accent="recovery" data-tool="recovery" href="pages/recovery.html">
+                <span class="tool-badge">01</span>
+                <h3>Recovery Assistant</h3>
+                <p>Recovery readiness scorer, post-recovery 2FA hardening lab, AI/rule guidance, and official platform links.</p>
+                <span class="tool-cta">Open Recovery Tool →</span>
+            </a>
+
+            <a class="tool-card" data-accent="link" data-tool="link" href="pages/link.html">
+                <span class="tool-badge">02</span>
+                <h3>Link &amp; Website Check</h3>
+                <p>5-vector phishing radar, visual risk gauge, plain-text URL anatomy, and Google Safe Browsing lookup.</p>
+                <span class="tool-cta">Check a Website →</span>
+            </a>
+
+            <a class="tool-card" data-accent="financial" data-tool="financial" href="pages/financial.html">
+                <span class="tool-badge">03</span>
+                <h3>Financial Scam Check</h3>
+                <p>4-category SMS scam radar (OTP, KYC, Prize, Courier) + live 44-institution directory with sender lookup.</p>
+                <span class="tool-cta">Analyze SMS →</span>
+            </a>
+
+            <a class="tool-card" data-accent="safety" data-tool="safety" href="pages/safety.html">
+                <span class="tool-badge">04</span>
+                <h3>Safety Assistance</h3>
+                <p>Urgency-grouped 8-category matrix (English &amp; Roman Urdu), evidence prep kit, and live Pakistani helplines.</p>
+                <span class="tool-cta">Get Safety Guidance →</span>
+            </a>
+        </div>
+    </section>
+
+    <section id="about" class="section-block about-grid" aria-labelledby="about-heading">
+        <article class="crystal-panel">
+            <span class="eyebrow">About &amp; Scope</span>
+            <h2 id="about-heading">Guidance-First Digital Protection</h2>
+            <p>
+                Digital Safety Toolkit brings together account recovery guidance, passive link inspection,
+                financial SMS screening, and public safety directory support under one accessible platform.
+            </p>
+            <p>
+                <strong>Important scope:</strong> This platform provides educational risk indicators and official reporting
+                guidance only. It does not directly recover accounts, guarantee link safety, or replace emergency services.
+                Never enter passwords, OTPs, PINs, or CNIC numbers.
+            </p>
+        </article>
+
+        <article class="crystal-panel developer-card" aria-labelledby="dev-heading">
+            <div>
+                <span class="eyebrow">Developer Attribution</span>
+                <h2 id="dev-heading">Saqib</h2>
+                <p>
+                    <strong>BS Artificial Intelligence</strong><br>
+                    Emerson University Multan
+                </p>
+                <p>
+                    Built with HTML, CSS, JavaScript, Python (Flask), C++, JSON databases, and optional AI/threat APIs.
+                </p>
+            </div>
+            <div class="monogram-badge" aria-label="Developer initials SQ">SQ</div>
+        </article>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div>
+            <strong>Digital Safety Toolkit</strong> · Your Safety Companion · © <span id="current-year"></span> Saqib
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="pages/recovery.html">Recovery</a>
+            <a href="pages/link.html">Link Check</a>
+            <a href="pages/financial.html">Financial SMS</a>
+            <a href="pages/safety.html">Safety Help</a>
+        </nav>
+        <div>Privacy: Submitted messages and URLs are never saved in browser storage.</div>
+    </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="assets/theme.js"></script>
+<script src="assets/fx3d.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/tour.js"></script>
+</body>
+</html>

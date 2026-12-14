@@ -1,0 +1,129 @@
+{
+  "version": "1.0",
+  "categories": [
+    {
+      "id": "immediate_danger",
+      "name": "Immediate Danger",
+      "description": "Situations involving an urgent threat to someone's safety.",
+      "keywords": [
+        "emergency",
+        "danger",
+        "threat",
+        "help me",
+        "unsafe",
+        "attack",
+        "injured",
+        "bachao",
+        "khatra"
+      ],
+      "priority": "critical"
+    },
+    {
+      "id": "harassment_women_safety",
+      "name": "Harassment and Women Safety",
+      "description": "Harassment, stalking, threatening messages and personal safety concerns.",
+      "keywords": [
+        "harassment",
+        "stalking",
+        "follow me",
+        "blackmail",
+        "women safety",
+        "molest",
+        "pareshan",
+        "dhamki"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "financial_fraud",
+      "name": "Financial Fraud",
+      "description": "Scams involving banks, mobile wallets, payments and financial transactions.",
+      "keywords": [
+        "fraud",
+        "scam",
+        "bank",
+        "jazzcash",
+        "easypaisa",
+        "money stolen",
+        "payment",
+        "transaction",
+        "paise",
+        "paisa"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "cybercrime",
+      "name": "Cybercrime",
+      "description": "Online account misuse, hacking, suspicious links and digital crimes.",
+      "keywords": [
+        "hacked",
+        "hacking",
+        "fake account",
+        "fake profile",
+        "online blackmail",
+        "cybercrime",
+        "suspicious link",
+        "account stolen"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "lost_documents",
+      "name": "Lost Documents",
+      "description": "Lost or misplaced CNIC and other important identity documents.",
+      "keywords": [
+        "lost cnic",
+        "cnic lost",
+        "identity card",
+        "lost document",
+        "passport lost",
+        "document missing",
+        "gum ho gaya"
+      ],
+      "priority": "normal"
+    },
+    {
+      "id": "police_complaint",
+      "name": "Police Complaint",
+      "description": "Guidance about police complaints and reporting incidents.",
+      "keywords": [
+        "police complaint",
+        "fir",
+        "report to police",
+        "police station",
+        "complaint against police",
+        "report incident"
+      ],
+      "priority": "normal"
+    },
+    {
+      "id": "government_services",
+      "name": "Government Services",
+      "description": "Finding official government departments, services and complaint platforms.",
+      "keywords": [
+        "government",
+        "nadra",
+        "citizen portal",
+        "government scheme",
+        "government service",
+        "official website",
+        "department"
+      ],
+      "priority": "normal"
+    },
+    {
+      "id": "general_safety",
+      "name": "General Safety Assistance",
+      "description": "General safety questions and guidance that do not match another category.",
+      "keywords": [
+        "safety",
+        "guidance",
+        "information",
+        "help",
+        "advice"
+      ],
+      "priority": "normal"
+    }
+  ]
+}
