@@ -504,6 +504,19 @@ textarea.form-control {
 }
 
 @media (max-width: 600px) {
+    .module-shell {
+        padding: 16px 12px 48px;
+    }
+
+    .solid-form-panel,
+    .submodule-panel {
+        padding: 16px;
+    }
+
+    .form-control {
+        font-size: 16px;
+    }
+
     .radar-grid {
         grid-template-columns: 1fr;
     }
