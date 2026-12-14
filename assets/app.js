@@ -83,14 +83,126 @@
         }
     };
 
-    function initMobileNav() {
-        const menuBtn = document.getElementById("mobile-menu-btn");
-        const drawer = document.getElementById("mobile-drawer");
-        if (!menuBtn || !drawer) return;
+    function initSidebarNav() {
+        const toggleBtn = document.getElementById("sidebar-toggle-btn") || document.getElementById("mobile-menu-btn");
+        if (!toggleBtn) return;
 
-        menuBtn.addEventListener("click", () => {
-            const isOpen = drawer.classList.toggle("open");
-            menuBtn.setAttribute("aria-expanded", String(isOpen));
+        const inPages = window.location.pathname.includes("/pages/");
+        const prefix = inPages ? "../" : "";
+        const currentFile = window.location.pathname.split("/").pop() || "index.html";
+
+        const navItems = [
+            { num: "00", label: "Home Overview", href: `${prefix}index.html`, match: "index.html" },
+            { num: "01", label: "Recovery Assistant", href: `${prefix}pages/recovery.html`, match: "recovery.html" },
+            { num: "02", label: "Link & Website Check", href: `${prefix}pages/link.html`, match: "link.html" },
+            { num: "03", label: "Financial Scam Check", href: `${prefix}pages/financial.html`, match: "financial.html" },
+            { num: "04", label: "Safety Assistance", href: `${prefix}pages/safety.html`, match: "safety.html" }
+        ];
+
+        const backdrop = document.createElement("div");
+        backdrop.id = "sidebar-backdrop";
+        backdrop.className = "sidebar-backdrop";
+
+        const sidebar = document.createElement("aside");
+        sidebar.id = "left-sidebar";
+        sidebar.className = "left-sidebar";
+        sidebar.setAttribute("aria-label", "Sidebar navigation");
+        sidebar.setAttribute("aria-hidden", "true");
+
+        const head = document.createElement("div");
+        head.className = "sidebar-head";
+
+        const brandWrap = document.createElement("div");
+        brandWrap.className = "brand";
+        brandWrap.innerHTML = `
+            <span class="brand-logo-wrap">
+                <img class="brand-logo-img" src="${prefix}assets/ds-logo.jpg" alt="DS Logo">
+            </span>
+            <span class="brand-text">
+                <strong>Digital Safety</strong>
+                <small>Menu &amp; Tools</small>
+            </span>
+        `;
+
+        const closeBtn = document.createElement("button");
+        closeBtn.type = "button";
+        closeBtn.className = "sidebar-close-btn";
+        closeBtn.setAttribute("aria-label", "Close sidebar");
+        closeBtn.textContent = "✕";
+
+        head.append(brandWrap, closeBtn);
+
+        const navLabel = document.createElement("div");
+        navLabel.className = "sidebar-section-label";
+        navLabel.textContent = "Modules & Pages";
+
+        const navList = document.createElement("nav");
+        navList.className = "sidebar-nav-list";
+        navList.setAttribute("aria-label", "Sidebar modules");
+
+        navItems.forEach(item => {
+            const a = document.createElement("a");
+            a.className = "sidebar-link";
+            a.href = item.href;
+            if (currentFile === item.match || (currentFile === "" && item.match === "index.html")) {
+                a.setAttribute("aria-current", "page");
+            }
+            const num = document.createElement("span");
+            num.className = "sidebar-link-num";
+            num.textContent = item.num;
+            const txt = document.createElement("span");
+            txt.textContent = item.label;
+            a.append(num, txt);
+            navList.appendChild(a);
+        });
+
+        const footerBox = document.createElement("div");
+        footerBox.className = "sidebar-footer-box";
+
+        const tourBtn = document.createElement("button");
+        tourBtn.type = "button";
+        tourBtn.className = "btn-primary";
+        tourBtn.style.width = "100%";
+        tourBtn.textContent = "Guided Tour / Help";
+        tourBtn.addEventListener("click", () => {
+            closeSidebar();
+            document.getElementById("tour-trigger")?.click();
+        });
+
+        const emInfo = document.createElement("div");
+        emInfo.className = "sidebar-section-label";
+        emInfo.textContent = "Emergency: Police 15 · NCCIA 1799";
+
+        footerBox.append(tourBtn, emInfo);
+        sidebar.append(head, navLabel, navList, footerBox);
+        document.body.append(backdrop, sidebar);
+
+        function openSidebar() {
+            sidebar.classList.add("open");
+            backdrop.classList.add("open");
+            sidebar.setAttribute("aria-hidden", "false");
+            toggleBtn.setAttribute("aria-expanded", "true");
+            closeBtn.focus();
+        }
+
+        function closeSidebar() {
+            sidebar.classList.remove("open");
+            backdrop.classList.remove("open");
+            sidebar.setAttribute("aria-hidden", "true");
+            toggleBtn.setAttribute("aria-expanded", "false");
+        }
+
+        toggleBtn.addEventListener("click", () => {
+            if (sidebar.classList.contains("open")) closeSidebar();
+            else openSidebar();
+        });
+        closeBtn.addEventListener("click", closeSidebar);
+        backdrop.addEventListener("click", closeSidebar);
+        document.addEventListener("keydown", e => {
+            if (e.key === "Escape" && sidebar.classList.contains("open")) {
+                closeSidebar();
+                toggleBtn.focus();
+            }
         });
     }
 
@@ -326,7 +438,7 @@
     }
 
     document.addEventListener("DOMContentLoaded", () => {
-        initMobileNav();
+        initSidebarNav();
         initHomeChatbot();
 
         const year = document.getElementById("current-year");
